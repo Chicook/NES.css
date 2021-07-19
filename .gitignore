@@ -1,5 +1,5 @@
 node_modules
-.vscode
+.idea
 css
 storybook-static
 .DS_Store
@@ -7,3 +7,4 @@ storybook-static
 # Ignoring built up css and map files
 scss/*.css
 scss/*.css.map
+config.bat
